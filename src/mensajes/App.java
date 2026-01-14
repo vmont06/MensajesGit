@@ -6,6 +6,6 @@ public class App {
 		mostrarMensaje();
 	}
 	static void mostrarMensaje() {
-		System.out.println("Mensaje inicial");
+		System.out.println("Bienvenido a la aplicación");
 	}
 }
